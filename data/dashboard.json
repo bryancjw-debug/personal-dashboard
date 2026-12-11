@@ -1,10 +1,18 @@
 {
-  "generatedAt": "2026-12-11T11:57:17.658Z",
+  "generatedAt": "2026-12-11T11:59:25.221Z",
   "health": "ok",
   "errors": [],
   "summary": "Captured 179 updates across news, markets, FX, crypto, commodities, and Singapore policy sources.",
   "news": {
     "world": [
+      {
+        "title": "Anthropic, OpenAI filed replies to EU's questions, Commission spokesperson says",
+        "url": "https://www.channelnewsasia.com/business/anthropic-openai-filed-replies-eus-questions-commission-spokesperson-says-6710506",
+        "source": "CNA Business",
+        "category": "World finance",
+        "date": "Fri, 11 Dec 2026 19:44:39 +0800",
+        "summary": null
+      },
       {
         "title": "Early AI usage lifts productivity, poorer nations lagging, OECD says",
         "url": "https://www.channelnewsasia.com/business/early-ai-usage-lifts-productivity-poorer-nations-lagging-oecd-says-6710486",
@@ -52,14 +60,6 @@
         "category": "World finance",
         "date": "Fri, 11 Dec 2026 18:04:32 +0800",
         "summary": null
-      },
-      {
-        "title": "Shanghai regulator summons Bilibili over telecom fraud risks",
-        "url": "https://www.channelnewsasia.com/business/shanghai-regulator-summons-bilibili-over-telecom-fraud-risks-6710201",
-        "source": "CNA Business",
-        "category": "World finance",
-        "date": "Fri, 11 Dec 2026 17:57:42 +0800",
-        "summary": null
       }
     ],
     "singapore": [
@@ -104,14 +104,6 @@
         "summary": "The district will be home to Singapore's first robot precinct, where more than 50 robots will be deployed for cleaning, security patrolling and wayfinding. "
       },
       {
-        "title": "Closed-door Nvidia CEO hearing exposes 'counterintelligence catastrophe', lawmaker says",
-        "url": "https://www.channelnewsasia.com/world/nvidia-jensen-huang-us-hearing-counterintelligence-catastrophe-6708986",
-        "source": "CNA Business",
-        "category": "Singapore finance",
-        "date": "Fri, 11 Dec 2026 06:52:00 +0800",
-        "summary": "\"This is a massive failure on the part of the government to protect one of our most sensitive equities,\" said Representative Jim Himes, the top Democrat on the Intelligence Committ"
-      },
-      {
         "title": "Atlas Kitchen cyberattack: Personal data of about 340,000 diners accessed across 74 merchant accounts",
         "url": "https://www.channelnewsasia.com/singapore/atlas-kitchen-cybersecurity-breach-data-6694886",
         "source": "CNA Singapore",
@@ -126,6 +118,13 @@
         "category": "Singapore news",
         "date": "Thu, 10 Dec 2026 20:00:00 +0800",
         "summary": "The upcoming facility is expected to begin operating by 2029 and create more than 90 new jobs."
+      },
+      {
+        "title": "More than 782,000 Singaporean seniors to benefit from $1.04 billion Budget 2026 CPF top-up to boost retirement savings",
+        "url": "https://www.cpf.gov.sg/member/infohub/news/news-releases/more-than-782000-singaporean-seniors-to-benefit-from-budget-2026-cpf-top-up",
+        "source": "CPF",
+        "category": "Retirement policy",
+        "date": null
       }
     ]
   },
@@ -158,7 +157,7 @@
         "url": "https://eservices.mas.gov.sg/statistics/fdanet/BondTreasuryBillsCMTBsAuctions.aspx"
       }
     ],
-    "updatedAt": "2026-12-11T11:57:18.845Z",
+    "updatedAt": "2026-12-11T11:59:27.726Z",
     "source": "MAS pages with public rate tracker fallback"
   },
   "cryptoFocus": [
@@ -166,69 +165,69 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 60686,
+      "price": 60732,
       "change1h": 0.0706,
-      "change24h": -2.62269,
+      "change24h": -2.60596,
       "change7d": -7.1215,
       "change30d": -36.4418,
       "high24h": 62960,
       "low24h": 59882,
-      "volume24h": 39278624945,
-      "marketCap": 1221071848057,
-      "fdv": 1221071848057,
-      "volumeToMarketCap": 3.2167333156931863,
+      "volume24h": 39318853382,
+      "marketCap": 1222109597274,
+      "fdv": 1222109597274,
+      "volumeToMarketCap": 3.217293561044232,
       "ath": 162824,
-      "athDrawdown": -62.72908170785634,
+      "athDrawdown": -62.700830344420964,
       "circulatingSupply": 20123081.25,
       "totalSupply": 20123081.25,
       "marketCapRank": 1,
-      "lastUpdated": "2026-12-11T11:56:55.000Z",
+      "lastUpdated": "2026-12-11T11:58:43.000Z",
       "url": "https://www.coingecko.com/en/coins/bitcoin"
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1888.87,
+      "price": 1889.7,
       "change1h": 0.5199,
-      "change24h": -0.79031,
+      "change24h": -0.74481,
       "change7d": -5.481,
       "change30d": -28.9751,
       "high24h": 1921.3,
       "low24h": 1852.66,
-      "volume24h": 11688004081,
-      "marketCap": 230977326550,
-      "fdv": 230977405633,
-      "volumeToMarketCap": 5.060238706360591,
+      "volume24h": 11685027746,
+      "marketCap": 231098852284,
+      "fdv": 231098931408,
+      "volumeToMarketCap": 5.056289821656118,
       "ath": 6489.66,
-      "athDrawdown": -70.89416086513008,
+      "athDrawdown": -70.8813712890968,
       "circulatingSupply": 122293651.42826793,
       "totalSupply": 122293693.29947916,
       "marketCapRank": 2,
-      "lastUpdated": "2026-12-11T11:56:55.000Z",
+      "lastUpdated": "2026-12-11T11:58:43.000Z",
       "url": "https://www.coingecko.com/en/coins/ethereum"
     },
     {
       "id": "hyperliquid",
       "symbol": "HYPE",
       "name": "Hyperliquid",
-      "price": 76.36,
+      "price": 76.35,
       "change1h": 0.1831,
-      "change24h": -7.01829,
+      "change24h": -7.11629,
       "change7d": -3.6669,
       "change30d": -17.8571,
       "high24h": 83.4,
       "low24h": 75.79,
-      "volume24h": 995933912,
-      "marketCap": 18136491119,
-      "fdv": 72505269722,
-      "volumeToMarketCap": 5.491326329141186,
+      "volume24h": 996952274,
+      "marketCap": 18137975707,
+      "fdv": 72511204744,
+      "volumeToMarketCap": 5.49649139520705,
       "ath": 124.99,
-      "athDrawdown": -38.90711256900552,
+      "athDrawdown": -38.91511320905673,
       "circulatingSupply": 237554828.43183815,
       "totalSupply": 949686286.9718381,
       "marketCapRank": 10,
-      "lastUpdated": "2026-12-11T11:56:55.000Z",
+      "lastUpdated": "2026-12-11T11:58:43.000Z",
       "url": "https://www.coingecko.com/en/coins/hyperliquid"
     }
   ],
@@ -292,6 +291,13 @@
           "url": "https://www.nasdaq.com/market-activity/stocks/brc"
         },
         {
+          "symbol": "SMDS",
+          "name": "DS Smith plc",
+          "price": 10.23,
+          "changePct": 4.92307,
+          "url": "https://www.nasdaq.com/market-activity/stocks/smds"
+        },
+        {
           "symbol": "PL",
           "name": "Planet Labs PBC",
           "price": 12.36,
@@ -332,13 +338,6 @@
           "price": 18.66,
           "changePct": 3.55161,
           "url": "https://www.nasdaq.com/market-activity/stocks/eras"
-        },
-        {
-          "symbol": "SUN",
-          "name": "Sunoco LP",
-          "price": 66.97,
-          "changePct": 3.5245,
-          "url": "https://www.nasdaq.com/market-activity/stocks/sun"
         }
       ],
       "losers": [
@@ -887,84 +886,91 @@
           "symbol": "BTW",
           "name": "Bitway",
           "price": 5.29,
-          "changePct": 74.49465,
+          "changePct": 74.55901,
           "url": "https://www.coingecko.com/en/coins/bitway"
         },
         {
           "symbol": "RAIN",
           "name": "Rain",
-          "price": 0.00235141,
-          "changePct": 12.14015,
+          "price": 0.00233799,
+          "changePct": 10.88678,
           "url": "https://www.coingecko.com/en/coins/rain"
         },
         {
           "symbol": "PIEVERSE",
           "name": "Pieverse",
-          "price": 5.91,
-          "changePct": 7.96761,
+          "price": 5.92,
+          "changePct": 7.91368,
           "url": "https://www.coingecko.com/en/coins/pieverse"
         },
         {
           "symbol": "LTC",
           "name": "Litecoin",
-          "price": 47.35,
-          "changePct": 3.09927,
+          "price": 47.36,
+          "changePct": 3.09234,
           "url": "https://www.coingecko.com/en/coins/litecoin"
         },
         {
           "symbol": "LEO",
           "name": "LEO Token",
           "price": 12.07,
-          "changePct": 2.52657,
+          "changePct": 2.53077,
           "url": "https://www.coingecko.com/en/coins/leo-token"
         },
         {
           "symbol": "JST",
           "name": "JUST",
-          "price": 0.189777,
-          "changePct": 2.45864,
+          "price": 0.18983,
+          "changePct": 2.40976,
           "url": "https://www.coingecko.com/en/coins/just"
         },
         {
           "symbol": "OKB",
           "name": "OKB",
-          "price": 106.38,
-          "changePct": 1.27219,
+          "price": 106.4,
+          "changePct": 1.19433,
           "url": "https://www.coingecko.com/en/coins/okb"
-        },
-        {
-          "symbol": "XLM",
-          "name": "Stellar",
-          "price": 0.156056,
-          "changePct": 0.71383,
-          "url": "https://www.coingecko.com/en/coins/stellar"
         },
         {
           "symbol": "CC",
           "name": "Canton",
-          "price": 0.090392,
-          "changePct": 0.69552,
+          "price": 0.0904,
+          "changePct": 0.75192,
           "url": "https://www.coingecko.com/en/coins/canton-network"
+        },
+        {
+          "symbol": "XLM",
+          "name": "Stellar",
+          "price": 0.155997,
+          "changePct": 0.63546,
+          "url": "https://www.coingecko.com/en/coins/stellar"
+        },
+        {
+          "symbol": "USDY",
+          "name": "Ondo US Dollar Yield",
+          "price": 1.5,
+          "changePct": 0.44886,
+          "url": "https://www.coingecko.com/en/coins/ondo-us-dollar-yield"
         },
         {
           "symbol": "OUSD",
           "name": "Open USD",
           "price": 1.29,
-          "changePct": 0.31779,
+          "changePct": 0.33113,
           "url": "https://www.coingecko.com/en/coins/open-usd"
         },
         {
           "symbol": "USD1",
           "name": "USD1",
           "price": 1.29,
-          "changePct": 0.27299,
+          "changePct": 0.29039,
           "url": "https://www.coingecko.com/en/coins/usd1-wlfi"
         },
         {
           "symbol": "DAI",
           "name": "Dai",
           "price": 1.3,
-          "changePct": 0.26468,
+          "changePct": 0.27432,
           "url": "https://www.coingecko.com/en/coins/dai"
         },
         {
@@ -975,125 +981,118 @@
           "url": "https://www.coingecko.com/en/coins/hashnote-usyc"
         },
         {
-          "symbol": "U",
-          "name": "United Stables",
+          "symbol": "USDS",
+          "name": "USDS",
           "price": 1.3,
-          "changePct": 0.25573,
-          "url": "https://www.coingecko.com/en/coins/united-stables"
-        },
-        {
-          "symbol": "USDG",
-          "name": "Global Dollar",
-          "price": 1.3,
-          "changePct": 0.25381,
-          "url": "https://www.coingecko.com/en/coins/global-dollar"
+          "changePct": 0.25539,
+          "url": "https://www.coingecko.com/en/coins/usds"
         }
       ],
       "losers": [
         {
           "symbol": "ZEC",
           "name": "Zcash",
-          "price": 930.6,
-          "changePct": -9.50736,
+          "price": 930.55,
+          "changePct": -9.65584,
           "url": "https://www.coingecko.com/en/coins/zcash"
         },
         {
           "symbol": "HYPE",
           "name": "Hyperliquid",
-          "price": 76.36,
-          "changePct": -7.01829,
+          "price": 76.35,
+          "changePct": -7.11629,
           "url": "https://www.coingecko.com/en/coins/hyperliquid"
         },
         {
           "symbol": "NEAR",
           "name": "NEAR Protocol",
           "price": 3.39,
-          "changePct": -5.3518,
+          "changePct": -5.36553,
           "url": "https://www.coingecko.com/en/coins/near"
+        },
+        {
+          "symbol": "CRO",
+          "name": "Cronos",
+          "price": 0.0442075,
+          "changePct": -4.41966,
+          "url": "https://www.coingecko.com/en/coins/crypto-com-chain"
         },
         {
           "symbol": "AAVE",
           "name": "Aave",
-          "price": 115.58,
-          "changePct": -4.35131,
+          "price": 115.56,
+          "changePct": -4.29536,
           "url": "https://www.coingecko.com/en/coins/aave"
         },
         {
           "symbol": "SOL",
           "name": "Solana",
-          "price": 74.29,
-          "changePct": -4.17153,
+          "price": 74.33,
+          "changePct": -4.13525,
           "url": "https://www.coingecko.com/en/coins/solana"
-        },
-        {
-          "symbol": "CRO",
-          "name": "Cronos",
-          "price": 0.04424595,
-          "changePct": -4.16123,
-          "url": "https://www.coingecko.com/en/coins/crypto-com-chain"
         },
         {
           "symbol": "XMR",
           "name": "Monero",
-          "price": 429.49,
-          "changePct": -3.92615,
+          "price": 429.34,
+          "changePct": -4.07155,
           "url": "https://www.coingecko.com/en/coins/monero"
         },
         {
           "symbol": "TAO",
           "name": "Bittensor",
-          "price": 188.23,
-          "changePct": -3.71976,
+          "price": 188.05,
+          "changePct": -3.96166,
           "url": "https://www.coingecko.com/en/coins/bittensor"
         },
         {
           "symbol": "LINK",
           "name": "Chainlink",
-          "price": 9.19,
-          "changePct": -3.46482,
+          "price": 9.2,
+          "changePct": -3.37325,
           "url": "https://www.coingecko.com/en/coins/chainlink"
         },
         {
           "symbol": "ENA",
           "name": "Ethena",
-          "price": 0.124485,
-          "changePct": -3.42595,
+          "price": 0.124631,
+          "changePct": -3.29238,
           "url": "https://www.coingecko.com/en/coins/ethena"
         },
         {
           "symbol": "ADA",
           "name": "Cardano",
-          "price": 0.162629,
-          "changePct": -3.13183,
+          "price": 0.162713,
+          "changePct": -3.14244,
           "url": "https://www.coingecko.com/en/coins/cardano"
-        },
-        {
-          "symbol": "SUI",
-          "name": "Sui",
-          "price": 0.747222,
-          "changePct": -2.77953,
-          "url": "https://www.coingecko.com/en/coins/sui"
         },
         {
           "symbol": "UNI",
           "name": "Uniswap",
           "price": 4.89,
-          "changePct": -2.75276,
+          "changePct": -2.79878,
           "url": "https://www.coingecko.com/en/coins/uniswap"
         },
         {
-          "symbol": "BTC",
-          "name": "Bitcoin",
-          "price": 60686,
-          "changePct": -2.62269,
-          "url": "https://www.coingecko.com/en/coins/bitcoin"
+          "symbol": "SUI",
+          "name": "Sui",
+          "price": 0.747645,
+          "changePct": -2.72996,
+          "url": "https://www.coingecko.com/en/coins/sui"
         },
         {
           "symbol": "XRP",
           "name": "XRP",
           "price": 1.011,
-          "changePct": -2.59227,
+          "changePct": -2.68549,
           "url": "https://www.coingecko.com/en/coins/ripple"
+        },
+        {
+          "symbol": "HBAR",
+          "name": "Hedera",
+          "price": 0.060933,
+          "changePct": -2.68436,
+          "url": "https://www.coingecko.com/en/coins/hedera-hashgraph"
         }
       ]
     },
@@ -1109,50 +1108,50 @@
         {
           "symbol": "ZC",
           "name": "Corn futures · Commodity",
-          "price": 448.25,
-          "changePct": 3.821656050955414,
+          "price": 448,
+          "changePct": 3.7637521713954833,
           "url": "https://www.cmegroup.com/search.html?q=Corn%20futures"
-        },
-        {
-          "symbol": "NG",
-          "name": "Natural gas futures · Commodity",
-          "price": 4.082,
-          "changePct": 2.7176654129392976,
-          "url": "https://www.cmegroup.com/search.html?q=Natural%20gas%20futures"
         },
         {
           "symbol": "PA",
           "name": "Palladium futures · Commodity",
-          "price": 922.5,
-          "changePct": 2.4203383476759512,
+          "price": 924,
+          "changePct": 2.5868754832006275,
           "url": "https://www.cmegroup.com/search.html?q=Palladium%20futures"
         },
         {
-          "symbol": "CC",
-          "name": "Cocoa futures · Commodity",
-          "price": 5227,
-          "changePct": 1.5543034777540314,
-          "url": "https://www.cmegroup.com/search.html?q=Cocoa%20futures"
+          "symbol": "NG",
+          "name": "Natural gas futures · Commodity",
+          "price": 4.059,
+          "changePct": 2.1389034569134346,
+          "url": "https://www.cmegroup.com/search.html?q=Natural%20gas%20futures"
         },
         {
           "symbol": "SB",
           "name": "Sugar futures · Commodity",
-          "price": 17.71,
-          "changePct": 1.4899669094154862,
+          "price": 17.73,
+          "changePct": 1.6045800849201879,
           "url": "https://www.cmegroup.com/search.html?q=Sugar%20futures"
+        },
+        {
+          "symbol": "CC",
+          "name": "Cocoa futures · Commodity",
+          "price": 5226,
+          "changePct": 1.5348746842821062,
+          "url": "https://www.cmegroup.com/search.html?q=Cocoa%20futures"
         },
         {
           "symbol": "HG",
           "name": "Copper futures · Commodity",
-          "price": 5.553,
-          "changePct": 1.4246593009331974,
+          "price": 5.554,
+          "changePct": 1.442924141434002,
           "url": "https://www.cmegroup.com/search.html?q=Copper%20futures"
         },
         {
           "symbol": "SI",
           "name": "Silver futures · Commodity",
-          "price": 44.455,
-          "changePct": 1.2573175491540947,
+          "price": 44.5,
+          "changePct": 1.3598162397336047,
           "url": "https://www.cmegroup.com/search.html?q=Silver%20futures"
         },
         {
@@ -1165,15 +1164,15 @@
         {
           "symbol": "GC",
           "name": "Gold futures · Commodity",
-          "price": 3761.2,
-          "changePct": 0.4111258201486942,
+          "price": 3762.3,
+          "changePct": 0.44049204326955993,
           "url": "https://www.cmegroup.com/search.html?q=Gold%20futures"
         },
         {
           "symbol": "PL",
           "name": "Platinum futures · Commodity",
-          "price": 1303.9,
-          "changePct": 0.053717683728854264,
+          "price": 1306.2,
+          "changePct": 0.2302063336809762,
           "url": "https://www.cmegroup.com/search.html?q=Platinum%20futures"
         },
         {
@@ -1186,22 +1185,22 @@
         {
           "symbol": "ZS",
           "name": "Soybean futures · Commodity",
-          "price": 1269.5,
-          "changePct": -0.19654088050314467,
+          "price": 1270,
+          "changePct": -0.15723270440251574,
           "url": "https://www.cmegroup.com/search.html?q=Soybean%20futures"
         },
         {
           "symbol": "CT",
           "name": "Cotton futures · Commodity",
-          "price": 90.36,
-          "changePct": -1.0187325076137252,
+          "price": 90.39,
+          "changePct": -0.985870201009346,
           "url": "https://www.cmegroup.com/search.html?q=Cotton%20futures"
         },
         {
           "symbol": "HO",
           "name": "Heating oil futures · Commodity",
-          "price": 3.2851,
-          "changePct": -1.940241773416883,
+          "price": 3.284,
+          "changePct": -1.9730766137715912,
           "url": "https://www.cmegroup.com/search.html?q=Heating%20oil%20futures"
         }
       ],
@@ -1209,50 +1208,50 @@
         {
           "symbol": "BZ",
           "name": "Brent crude futures · Commodity",
-          "price": 83.35,
-          "changePct": -7.573741718854027,
+          "price": 83.39,
+          "changePct": -7.529385986025636,
           "url": "https://www.cmegroup.com/search.html?q=Brent%20crude%20futures"
         },
         {
           "symbol": "CL",
           "name": "WTI crude futures · Commodity",
-          "price": 77.18,
-          "changePct": -5.7746349049394725,
+          "price": 77.25,
+          "changePct": -5.689175257924008,
           "url": "https://www.cmegroup.com/search.html?q=WTI%20crude%20futures"
         },
         {
           "symbol": "RB",
           "name": "RBOB gasoline futures · Commodity",
-          "price": 2.3913,
-          "changePct": -3.5182527038890092,
+          "price": 2.3915,
+          "changePct": -3.51018330671625,
           "url": "https://www.cmegroup.com/search.html?q=RBOB%20gasoline%20futures"
         },
         {
           "symbol": "KC",
           "name": "Coffee futures · Commodity",
-          "price": 271.35,
-          "changePct": -2.933281399046791,
+          "price": 272.15,
+          "changePct": -2.6471071780010633,
           "url": "https://www.cmegroup.com/search.html?q=Coffee%20futures"
         },
         {
           "symbol": "HO",
           "name": "Heating oil futures · Commodity",
-          "price": 3.2851,
-          "changePct": -1.940241773416883,
+          "price": 3.284,
+          "changePct": -1.9730766137715912,
           "url": "https://www.cmegroup.com/search.html?q=Heating%20oil%20futures"
         },
         {
           "symbol": "CT",
           "name": "Cotton futures · Commodity",
-          "price": 90.36,
-          "changePct": -1.0187325076137252,
+          "price": 90.39,
+          "changePct": -0.985870201009346,
           "url": "https://www.cmegroup.com/search.html?q=Cotton%20futures"
         },
         {
           "symbol": "ZS",
           "name": "Soybean futures · Commodity",
-          "price": 1269.5,
-          "changePct": -0.19654088050314467,
+          "price": 1270,
+          "changePct": -0.15723270440251574,
           "url": "https://www.cmegroup.com/search.html?q=Soybean%20futures"
         },
         {
@@ -1265,15 +1264,15 @@
         {
           "symbol": "PL",
           "name": "Platinum futures · Commodity",
-          "price": 1303.9,
-          "changePct": 0.053717683728854264,
+          "price": 1306.2,
+          "changePct": 0.2302063336809762,
           "url": "https://www.cmegroup.com/search.html?q=Platinum%20futures"
         },
         {
           "symbol": "GC",
           "name": "Gold futures · Commodity",
-          "price": 3761.2,
-          "changePct": 0.4111258201486942,
+          "price": 3762.3,
+          "changePct": 0.44049204326955993,
           "url": "https://www.cmegroup.com/search.html?q=Gold%20futures"
         },
         {
@@ -1286,30 +1285,30 @@
         {
           "symbol": "SI",
           "name": "Silver futures · Commodity",
-          "price": 44.455,
-          "changePct": 1.2573175491540947,
+          "price": 44.5,
+          "changePct": 1.3598162397336047,
           "url": "https://www.cmegroup.com/search.html?q=Silver%20futures"
         },
         {
           "symbol": "HG",
           "name": "Copper futures · Commodity",
-          "price": 5.553,
-          "changePct": 1.4246593009331974,
+          "price": 5.554,
+          "changePct": 1.442924141434002,
           "url": "https://www.cmegroup.com/search.html?q=Copper%20futures"
-        },
-        {
-          "symbol": "SB",
-          "name": "Sugar futures · Commodity",
-          "price": 17.71,
-          "changePct": 1.4899669094154862,
-          "url": "https://www.cmegroup.com/search.html?q=Sugar%20futures"
         },
         {
           "symbol": "CC",
           "name": "Cocoa futures · Commodity",
-          "price": 5227,
-          "changePct": 1.5543034777540314,
+          "price": 5226,
+          "changePct": 1.5348746842821062,
           "url": "https://www.cmegroup.com/search.html?q=Cocoa%20futures"
+        },
+        {
+          "symbol": "SB",
+          "name": "Sugar futures · Commodity",
+          "price": 17.73,
+          "changePct": 1.6045800849201879,
+          "url": "https://www.cmegroup.com/search.html?q=Sugar%20futures"
         }
       ]
     }
