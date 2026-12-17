@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T03:06:00.885Z",
+  "generatedAt": "2026-12-17T03:11:57.279Z",
   "health": "ok",
   "errors": [],
   "summary": "Captured 179 updates across news, markets, FX, crypto, commodities, and Singapore policy sources.",
@@ -155,7 +155,7 @@
         "url": "https://eservices.mas.gov.sg/statistics/fdanet/BondTreasuryBillsCMTBsAuctions.aspx"
       }
     ],
-    "updatedAt": "2026-12-17T03:06:03.120Z",
+    "updatedAt": "2026-12-17T03:11:59.360Z",
     "source": "MAS pages with public rate tracker fallback"
   },
   "cryptoFocus": [
@@ -163,69 +163,69 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 58305,
+      "price": 58469,
       "change1h": -0.4847,
-      "change24h": 0.11671,
+      "change24h": 0.41516,
       "change7d": -8.6309,
       "change30d": -30.8651,
-      "high24h": 58972,
-      "low24h": 55439,
-      "volume24h": 44342767514,
-      "marketCap": 1173359656497,
-      "fdv": 1173359656497,
-      "volumeToMarketCap": 3.7791283574878367,
+      "high24h": 58968,
+      "low24h": 55435,
+      "volume24h": 43299851860,
+      "marketCap": 1176242739773,
+      "fdv": 1176242739773,
+      "volumeToMarketCap": 3.6812003505633815,
       "ath": 162824,
-      "athDrawdown": -64.19139684567385,
+      "athDrawdown": -64.09067459342603,
       "circulatingSupply": 20124390.625,
       "totalSupply": 20124390.625,
       "marketCapRank": 1,
-      "lastUpdated": "2026-12-17T03:05:47.000Z",
+      "lastUpdated": "2026-12-17T03:10:58.000Z",
       "url": "https://www.coingecko.com/en/coins/bitcoin"
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 1813.17,
+      "price": 1815.42,
       "change1h": 0.0959,
-      "change24h": -0.25647,
+      "change24h": -0.18045,
       "change7d": -5.7308,
       "change30d": -23.5385,
-      "high24h": 1840.28,
-      "low24h": 1701.31,
-      "volume24h": 13459384709,
-      "marketCap": 221765707971,
-      "fdv": 221765707971,
-      "volumeToMarketCap": 6.06919114417819,
+      "high24h": 1840.14,
+      "low24h": 1701.17,
+      "volume24h": 13474477627,
+      "marketCap": 221973463497,
+      "fdv": 221973463497,
+      "volumeToMarketCap": 6.070310123886547,
       "ath": 6489.66,
-      "athDrawdown": -72.0606318358743,
+      "athDrawdown": -72.02596129843474,
       "circulatingSupply": 122308451.473155,
       "totalSupply": 122308451.473155,
       "marketCapRank": 3,
-      "lastUpdated": "2026-12-17T03:05:47.000Z",
+      "lastUpdated": "2026-12-17T03:10:58.000Z",
       "url": "https://www.coingecko.com/en/coins/ethereum"
     },
     {
       "id": "hyperliquid",
       "symbol": "HYPE",
       "name": "Hyperliquid",
-      "price": 86.69,
+      "price": 87.02,
       "change1h": 0.6077,
-      "change24h": 6.5016,
+      "change24h": 6.65519,
       "change7d": 6.1015,
       "change30d": -4.128,
-      "high24h": 86.86,
+      "high24h": 86.85,
       "low24h": 79.46,
-      "volume24h": 1399638570,
-      "marketCap": 20593239491,
-      "fdv": 82331172790,
-      "volumeToMarketCap": 6.796592496346644,
+      "volume24h": 1409580982,
+      "marketCap": 20667239376,
+      "fdv": 82627022177,
+      "volumeToMarketCap": 6.820364134538876,
       "ath": 124.99,
-      "athDrawdown": -30.642451396111685,
+      "athDrawdown": -30.37843027442195,
       "circulatingSupply": 237537813.3246051,
       "totalSupply": 949669271.8646051,
       "marketCapRank": 10,
-      "lastUpdated": "2026-12-17T03:05:47.000Z",
+      "lastUpdated": "2026-12-17T03:10:58.000Z",
       "url": "https://www.coingecko.com/en/coins/hyperliquid"
     }
   ],
@@ -451,58 +451,65 @@
         {
           "symbol": "C07",
           "name": "Jardine Cycle & Carriage · SGX equity",
-          "price": 24.48,
-          "changePct": 5.51723790934208,
+          "price": 24.59,
+          "changePct": 5.991375824784383,
           "url": "https://www.sgx.com/securities/equities/C07"
         },
         {
           "symbol": "F34",
           "name": "Wilmar · SGX equity",
-          "price": 2.86,
-          "changePct": 1.779361503153654,
+          "price": 2.88,
+          "changePct": 2.4911052898889947,
           "url": "https://www.sgx.com/securities/equities/F34"
         },
         {
           "symbol": "J36",
           "name": "Jardine Matheson · SGX equity",
-          "price": 57.27,
-          "changePct": 1.112289225177331,
+          "price": 57.75,
+          "changePct": 1.959746861428157,
           "url": "https://www.sgx.com/securities/equities/J36"
-        },
-        {
-          "symbol": "S58",
-          "name": "SATS · SGX equity",
-          "price": 3.59,
-          "changePct": 0.8426982500745688,
-          "url": "https://www.sgx.com/securities/equities/S58"
-        },
-        {
-          "symbol": "BN4",
-          "name": "Keppel · SGX equity",
-          "price": 8.37,
-          "changePct": 0.4801929971224816,
-          "url": "https://www.sgx.com/securities/equities/BN4"
-        },
-        {
-          "symbol": "Z74",
-          "name": "Singtel · SGX equity",
-          "price": 4.24,
-          "changePct": 0.000005398156804388283,
-          "url": "https://www.sgx.com/securities/equities/Z74"
         },
         {
           "symbol": "Y92",
           "name": "Thai Beverage · SGX equity",
-          "price": 0.41,
-          "changePct": 8.72263095925144e-7,
+          "price": 0.415,
+          "changePct": 1.219513078022403,
           "url": "https://www.sgx.com/securities/equities/Y92"
         },
         {
           "symbol": "M44U",
           "name": "Mapletree Logistics Trust · SGX equity",
-          "price": 0.98,
-          "changePct": -0.000001946274079047576,
+          "price": 0.985,
+          "changePct": 0.5102021254286047,
           "url": "https://www.sgx.com/securities/equities/M44U"
+        },
+        {
+          "symbol": "BN4",
+          "name": "Keppel · SGX equity",
+          "price": 8.36,
+          "changePct": 0.3601449768152888,
+          "url": "https://www.sgx.com/securities/equities/BN4"
+        },
+        {
+          "symbol": "S58",
+          "name": "SATS · SGX equity",
+          "price": 3.57,
+          "changePct": 0.28090048823571273,
+          "url": "https://www.sgx.com/securities/equities/S58"
+        },
+        {
+          "symbol": "T82U",
+          "name": "Suntec REIT · SGX equity",
+          "price": 1.23,
+          "changePct": -0.0000015506899227738162,
+          "url": "https://www.sgx.com/securities/equities/T82U"
+        },
+        {
+          "symbol": "C38U",
+          "name": "CapitaLand Integrated Commercial Trust · SGX equity",
+          "price": 2.21,
+          "changePct": -0.0000017261073318244094,
+          "url": "https://www.sgx.com/securities/equities/C38U"
         },
         {
           "symbol": "N2IU",
@@ -512,25 +519,18 @@
           "url": "https://www.sgx.com/securities/equities/N2IU"
         },
         {
+          "symbol": "Z74",
+          "name": "Singtel · SGX equity",
+          "price": 4.23,
+          "changePct": -0.23584367117846605,
+          "url": "https://www.sgx.com/securities/equities/Z74"
+        },
+        {
           "symbol": "C09",
           "name": "City Developments · SGX equity",
           "price": 6.01,
           "changePct": -0.33167842640896833,
           "url": "https://www.sgx.com/securities/equities/C09"
-        },
-        {
-          "symbol": "C38U",
-          "name": "CapitaLand Integrated Commercial Trust · SGX equity",
-          "price": 2.2,
-          "changePct": -0.45249040607968716,
-          "url": "https://www.sgx.com/securities/equities/C38U"
-        },
-        {
-          "symbol": "T82U",
-          "name": "Suntec REIT · SGX equity",
-          "price": 1.22,
-          "changePct": -0.8130096681639892,
-          "url": "https://www.sgx.com/securities/equities/T82U"
         },
         {
           "symbol": "S68",
@@ -540,61 +540,54 @@
           "url": "https://www.sgx.com/securities/equities/S68"
         },
         {
+          "symbol": "G13",
+          "name": "Genting Singapore · SGX equity",
+          "price": 0.52,
+          "changePct": -0.9523764543250121,
+          "url": "https://www.sgx.com/securities/equities/G13"
+        },
+        {
           "symbol": "A17U",
           "name": "CapitaLand Ascendas REIT · SGX equity",
           "price": 2.07,
           "changePct": -0.956933731610263,
           "url": "https://www.sgx.com/securities/equities/A17U"
-        },
-        {
-          "symbol": "C6L",
-          "name": "Singapore Airlines · SGX equity",
-          "price": 6.84,
-          "changePct": -1.1560704539296778,
-          "url": "https://www.sgx.com/securities/equities/C6L"
         }
       ],
       "losers": [
         {
-          "symbol": "D05",
-          "name": "DBS Group · SGX equity",
-          "price": 59.42,
-          "changePct": -2.269735615752062,
-          "url": "https://www.sgx.com/securities/equities/D05"
-        },
-        {
           "symbol": "O39",
           "name": "OCBC Bank · SGX equity",
-          "price": 24.19,
-          "changePct": -2.262626262626257,
+          "price": 24.21,
+          "changePct": -2.1818181818181785,
           "url": "https://www.sgx.com/securities/equities/O39"
         },
         {
           "symbol": "U11",
           "name": "UOB · SGX equity",
-          "price": 33.24,
-          "changePct": -2.235294117647053,
+          "price": 33.27,
+          "changePct": -2.147058823529403,
           "url": "https://www.sgx.com/securities/equities/U11"
         },
         {
-          "symbol": "G13",
-          "name": "Genting Singapore · SGX equity",
-          "price": 0.515,
-          "changePct": -1.904757449956503,
-          "url": "https://www.sgx.com/securities/equities/G13"
+          "symbol": "D05",
+          "name": "DBS Group · SGX equity",
+          "price": 59.5,
+          "changePct": -2.1381566667325456,
+          "url": "https://www.sgx.com/securities/equities/D05"
         },
         {
           "symbol": "BS6",
           "name": "Yangzijiang Shipbuilding · SGX equity",
-          "price": 4.37,
-          "changePct": -1.3543979833770017,
+          "price": 4.38,
+          "changePct": -1.1286643403183725,
           "url": "https://www.sgx.com/securities/equities/BS6"
         },
         {
           "symbol": "C6L",
           "name": "Singapore Airlines · SGX equity",
-          "price": 6.84,
-          "changePct": -1.1560704539296778,
+          "price": 6.85,
+          "changePct": -1.0115617850026772,
           "url": "https://www.sgx.com/securities/equities/C6L"
         },
         {
@@ -605,25 +598,18 @@
           "url": "https://www.sgx.com/securities/equities/A17U"
         },
         {
+          "symbol": "G13",
+          "name": "Genting Singapore · SGX equity",
+          "price": 0.52,
+          "changePct": -0.9523764543250121,
+          "url": "https://www.sgx.com/securities/equities/G13"
+        },
+        {
           "symbol": "S68",
           "name": "Singapore Exchange · SGX equity",
           "price": 19.91,
           "changePct": -0.8959688960714307,
           "url": "https://www.sgx.com/securities/equities/S68"
-        },
-        {
-          "symbol": "T82U",
-          "name": "Suntec REIT · SGX equity",
-          "price": 1.22,
-          "changePct": -0.8130096681639892,
-          "url": "https://www.sgx.com/securities/equities/T82U"
-        },
-        {
-          "symbol": "C38U",
-          "name": "CapitaLand Integrated Commercial Trust · SGX equity",
-          "price": 2.2,
-          "changePct": -0.45249040607968716,
-          "url": "https://www.sgx.com/securities/equities/C38U"
         },
         {
           "symbol": "C09",
@@ -633,6 +619,13 @@
           "url": "https://www.sgx.com/securities/equities/C09"
         },
         {
+          "symbol": "Z74",
+          "name": "Singtel · SGX equity",
+          "price": 4.23,
+          "changePct": -0.23584367117846605,
+          "url": "https://www.sgx.com/securities/equities/Z74"
+        },
+        {
           "symbol": "N2IU",
           "name": "Mapletree Pan Asia Commercial Trust · SGX equity",
           "price": 1.09,
@@ -640,25 +633,32 @@
           "url": "https://www.sgx.com/securities/equities/N2IU"
         },
         {
-          "symbol": "M44U",
-          "name": "Mapletree Logistics Trust · SGX equity",
-          "price": 0.98,
-          "changePct": -0.000001946274079047576,
-          "url": "https://www.sgx.com/securities/equities/M44U"
+          "symbol": "C38U",
+          "name": "CapitaLand Integrated Commercial Trust · SGX equity",
+          "price": 2.21,
+          "changePct": -0.0000017261073318244094,
+          "url": "https://www.sgx.com/securities/equities/C38U"
         },
         {
-          "symbol": "Y92",
-          "name": "Thai Beverage · SGX equity",
-          "price": 0.41,
-          "changePct": 8.72263095925144e-7,
-          "url": "https://www.sgx.com/securities/equities/Y92"
+          "symbol": "T82U",
+          "name": "Suntec REIT · SGX equity",
+          "price": 1.23,
+          "changePct": -0.0000015506899227738162,
+          "url": "https://www.sgx.com/securities/equities/T82U"
         },
         {
-          "symbol": "Z74",
-          "name": "Singtel · SGX equity",
-          "price": 4.24,
-          "changePct": 0.000005398156804388283,
-          "url": "https://www.sgx.com/securities/equities/Z74"
+          "symbol": "S58",
+          "name": "SATS · SGX equity",
+          "price": 3.57,
+          "changePct": 0.28090048823571273,
+          "url": "https://www.sgx.com/securities/equities/S58"
+        },
+        {
+          "symbol": "BN4",
+          "name": "Keppel · SGX equity",
+          "price": 8.36,
+          "changePct": 0.3601449768152888,
+          "url": "https://www.sgx.com/securities/equities/BN4"
         }
       ]
     },
@@ -772,18 +772,18 @@
       ],
       "losers": [
         {
-          "symbol": "G3B",
-          "name": "Nikko AM Singapore STI ETF · SG ETF",
-          "price": 4.87,
-          "changePct": -1.5166869374683754,
-          "url": "https://www.sgx.com/securities/etf/G3B"
-        },
-        {
           "symbol": "ES3",
           "name": "SPDR Straits Times Index ETF · SG ETF",
-          "price": 4.782,
-          "changePct": -1.4020599169005539,
+          "price": 4.783,
+          "changePct": -1.3814413597940853,
           "url": "https://www.sgx.com/securities/etf/ES3"
+        },
+        {
+          "symbol": "G3B",
+          "name": "Nikko AM Singapore STI ETF · SG ETF",
+          "price": 4.88,
+          "changePct": -1.3144624753276577,
+          "url": "https://www.sgx.com/securities/etf/G3B"
         },
         {
           "symbol": "OVQ",
@@ -883,260 +883,267 @@
         {
           "symbol": "BTW",
           "name": "Bitway",
-          "price": 4.95,
-          "changePct": 16.70545,
+          "price": 4.96,
+          "changePct": 16.7887,
           "url": "https://www.coingecko.com/en/coins/bitway"
         },
         {
           "symbol": "ENA",
           "name": "Ethena",
-          "price": 0.13683,
-          "changePct": 8.88938,
+          "price": 0.136649,
+          "changePct": 8.68407,
           "url": "https://www.coingecko.com/en/coins/ethena"
         },
         {
           "symbol": "PEPE",
           "name": "Pepe",
-          "price": 0.00000487,
-          "changePct": 6.78787,
+          "price": 0.00000488,
+          "changePct": 6.90148,
           "url": "https://www.coingecko.com/en/coins/pepe"
         },
         {
           "symbol": "HYPE",
           "name": "Hyperliquid",
-          "price": 86.69,
-          "changePct": 6.5016,
+          "price": 87.02,
+          "changePct": 6.65519,
           "url": "https://www.coingecko.com/en/coins/hyperliquid"
         },
         {
           "symbol": "VVV",
           "name": "Venice Token",
-          "price": 32.74,
-          "changePct": 5.3322,
+          "price": 32.77,
+          "changePct": 5.52374,
           "url": "https://www.coingecko.com/en/coins/venice-token"
         },
         {
           "symbol": "ZEC",
           "name": "Zcash",
-          "price": 856.01,
-          "changePct": 5.29063,
+          "price": 857.28,
+          "changePct": 5.09493,
           "url": "https://www.coingecko.com/en/coins/zcash"
         },
         {
           "symbol": "GRAM",
           "name": "Gram (prev. Toncoin)",
-          "price": 0.969315,
-          "changePct": 5.28664,
+          "price": 0.969565,
+          "changePct": 5.02962,
           "url": "https://www.coingecko.com/en/coins/the-open-network"
         },
         {
           "symbol": "AVAX",
           "name": "Avalanche",
           "price": 7.56,
-          "changePct": 4.04378,
+          "changePct": 4.20306,
           "url": "https://www.coingecko.com/en/coins/avalanche-2"
         },
         {
           "symbol": "TAO",
           "name": "Bittensor",
-          "price": 200.91,
-          "changePct": 3.68659,
+          "price": 200.98,
+          "changePct": 3.80363,
           "url": "https://www.coingecko.com/en/coins/bittensor"
         },
         {
           "symbol": "AAVE",
           "name": "Aave",
-          "price": 116.53,
-          "changePct": 3.44908,
+          "price": 116.38,
+          "changePct": 3.26268,
           "url": "https://www.coingecko.com/en/coins/aave"
         },
         {
           "symbol": "RAIN",
           "name": "Rain",
-          "price": 0.00221134,
-          "changePct": 2.55482,
+          "price": 0.00221102,
+          "changePct": 2.5339,
           "url": "https://www.coingecko.com/en/coins/rain"
-        },
-        {
-          "symbol": "CRO",
-          "name": "Cronos",
-          "price": 0.04403348,
-          "changePct": 2.09802,
-          "url": "https://www.coingecko.com/en/coins/crypto-com-chain"
         },
         {
           "symbol": "LINK",
           "name": "Chainlink",
-          "price": 9.33,
-          "changePct": 1.82844,
+          "price": 9.34,
+          "changePct": 2.03887,
           "url": "https://www.coingecko.com/en/coins/chainlink"
+        },
+        {
+          "symbol": "CRO",
+          "name": "Cronos",
+          "price": 0.04398729,
+          "changePct": 2.01978,
+          "url": "https://www.coingecko.com/en/coins/crypto-com-chain"
         },
         {
           "symbol": "UNI",
           "name": "Uniswap",
-          "price": 5.1,
-          "changePct": 1.38178,
+          "price": 5.11,
+          "changePct": 1.63494,
           "url": "https://www.coingecko.com/en/coins/uniswap"
         },
         {
           "symbol": "PIEVERSE",
           "name": "Pieverse",
           "price": 5.8,
-          "changePct": 1.12994,
+          "changePct": 1.43306,
           "url": "https://www.coingecko.com/en/coins/pieverse"
         }
       ],
       "losers": [
         {
-          "symbol": "LTC",
-          "name": "Litecoin",
-          "price": 52.33,
-          "changePct": -4.7802,
-          "url": "https://www.coingecko.com/en/coins/litecoin"
-        },
-        {
           "symbol": "M",
           "name": "MemeCore",
-          "price": 0.675881,
-          "changePct": -4.5061,
+          "price": 0.673739,
+          "changePct": -5.21425,
           "url": "https://www.coingecko.com/en/coins/memecore"
+        },
+        {
+          "symbol": "LTC",
+          "name": "Litecoin",
+          "price": 52.52,
+          "changePct": -4.21538,
+          "url": "https://www.coingecko.com/en/coins/litecoin"
         },
         {
           "symbol": "LEO",
           "name": "LEO Token",
           "price": 11.94,
-          "changePct": -3.66661,
+          "changePct": -3.66684,
           "url": "https://www.coingecko.com/en/coins/leo-token"
-        },
-        {
-          "symbol": "FIGR_HELOC",
-          "name": "Figure Heloc",
-          "price": 1.31,
-          "changePct": -3.54076,
-          "url": "https://www.coingecko.com/en/coins/figure-heloc"
         },
         {
           "symbol": "NEAR",
           "name": "NEAR Protocol",
           "price": 2.96,
-          "changePct": -3.42472,
+          "changePct": -3.60835,
           "url": "https://www.coingecko.com/en/coins/near"
+        },
+        {
+          "symbol": "FIGR_HELOC",
+          "name": "Figure Heloc",
+          "price": 1.31,
+          "changePct": -3.54138,
+          "url": "https://www.coingecko.com/en/coins/figure-heloc"
         },
         {
           "symbol": "HBAR",
           "name": "Hedera",
-          "price": 0.057799,
-          "changePct": -3.37567,
+          "price": 0.057891,
+          "changePct": -3.1786,
           "url": "https://www.coingecko.com/en/coins/hedera-hashgraph"
         },
         {
           "symbol": "XLM",
           "name": "Stellar",
-          "price": 0.148693,
-          "changePct": -2.88455,
+          "price": 0.148946,
+          "changePct": -2.54943,
           "url": "https://www.coingecko.com/en/coins/stellar"
-        },
-        {
-          "symbol": "SHIB",
-          "name": "Shiba Inu",
-          "price": 0.00000405,
-          "changePct": -1.30628,
-          "url": "https://www.coingecko.com/en/coins/shiba-inu"
         },
         {
           "symbol": "OKB",
           "name": "OKB",
-          "price": 102.95,
-          "changePct": -1.16479,
+          "price": 102.98,
+          "changePct": -1.2426,
           "url": "https://www.coingecko.com/en/coins/okb"
         },
         {
-          "symbol": "CC",
-          "name": "Canton",
-          "price": 0.094997,
-          "changePct": -1.1039,
-          "url": "https://www.coingecko.com/en/coins/canton-network"
-        },
-        {
-          "symbol": "XMR",
-          "name": "Monero",
-          "price": 461.93,
-          "changePct": -0.84984,
-          "url": "https://www.coingecko.com/en/coins/monero"
+          "symbol": "SHIB",
+          "name": "Shiba Inu",
+          "price": 0.00000406,
+          "changePct": -1.1133,
+          "url": "https://www.coingecko.com/en/coins/shiba-inu"
         },
         {
           "symbol": "SOL",
           "name": "Solana",
-          "price": 71.96,
-          "changePct": -0.54296,
+          "price": 72.09,
+          "changePct": -0.43474,
           "url": "https://www.coingecko.com/en/coins/solana"
-        },
-        {
-          "symbol": "BCH",
-          "name": "Bitcoin Cash",
-          "price": 234.44,
-          "changePct": -0.51168,
-          "url": "https://www.coingecko.com/en/coins/bitcoin-cash"
-        },
-        {
-          "symbol": "XRP",
-          "name": "XRP",
-          "price": 0.965571,
-          "changePct": -0.42518,
-          "url": "https://www.coingecko.com/en/coins/ripple"
         },
         {
           "symbol": "EURSAFO",
           "name": "Spiko Amundi Overnight Swap Fund (EUR)",
           "price": 1.42,
-          "changePct": -0.40743,
+          "changePct": -0.42063,
           "url": "https://www.coingecko.com/en/coins/spiko-amundi-overnight-swap-fund-eur"
+        },
+        {
+          "symbol": "XRP",
+          "name": "XRP",
+          "price": 0.966307,
+          "changePct": -0.39964,
+          "url": "https://www.coingecko.com/en/coins/ripple"
+        },
+        {
+          "symbol": "CC",
+          "name": "Canton",
+          "price": 0.09527,
+          "changePct": -0.25914,
+          "url": "https://www.coingecko.com/en/coins/canton-network"
+        },
+        {
+          "symbol": "XAUT",
+          "name": "Tether Gold",
+          "price": 4767.85,
+          "changePct": -0.25681,
+          "url": "https://www.coingecko.com/en/coins/tether-gold"
+        },
+        {
+          "symbol": "XMR",
+          "name": "Monero",
+          "price": 464.05,
+          "changePct": -0.25496,
+          "url": "https://www.coingecko.com/en/coins/monero"
         }
       ]
     },
     "commodities": {
       "gainers": [
         {
-          "symbol": "HG",
-          "name": "Copper futures · Commodity",
-          "price": 5.409,
-          "changePct": 3.5710896704057604,
-          "url": "https://www.cmegroup.com/search.html?q=Copper%20futures"
-        },
-        {
           "symbol": "PA",
           "name": "Palladium futures · Commodity",
-          "price": 886,
-          "changePct": 3.5409591399699383,
+          "price": 889.5,
+          "changePct": 3.9499809875883294,
           "url": "https://www.cmegroup.com/search.html?q=Palladium%20futures"
         },
         {
           "symbol": "SI",
           "name": "Silver futures · Commodity",
-          "price": 42.765,
-          "changePct": 3.3445288027108973,
+          "price": 42.94,
+          "changePct": 3.767428195683517,
           "url": "https://www.cmegroup.com/search.html?q=Silver%20futures"
+        },
+        {
+          "symbol": "HG",
+          "name": "Copper futures · Commodity",
+          "price": 5.418,
+          "changePct": 3.7434209344164255,
+          "url": "https://www.cmegroup.com/search.html?q=Copper%20futures"
         },
         {
           "symbol": "PL",
           "name": "Platinum futures · Commodity",
-          "price": 1288.9,
-          "changePct": 2.3911622183282026,
+          "price": 1294,
+          "changePct": 2.796309962383959,
           "url": "https://www.cmegroup.com/search.html?q=Platinum%20futures"
         },
         {
           "symbol": "CL",
           "name": "WTI crude futures · Commodity",
-          "price": 79.5,
-          "changePct": 1.480729788531171,
+          "price": 79.67,
+          "changePct": 1.6977326069469,
           "url": "https://www.cmegroup.com/search.html?q=WTI%20crude%20futures"
         },
         {
           "symbol": "GC",
           "name": "Gold futures · Commodity",
-          "price": 3692.3,
-          "changePct": 1.470263560898457,
+          "price": 3694.6,
+          "changePct": 1.5334712109241966,
           "url": "https://www.cmegroup.com/search.html?q=Gold%20futures"
+        },
+        {
+          "symbol": "RB",
+          "name": "RBOB gasoline futures · Commodity",
+          "price": 2.443,
+          "changePct": 1.504070461267831,
+          "url": "https://www.cmegroup.com/search.html?q=RBOB%20gasoline%20futures"
         },
         {
           "symbol": "NG",
@@ -1146,11 +1153,11 @@
           "url": "https://www.cmegroup.com/search.html?q=Natural%20gas%20futures"
         },
         {
-          "symbol": "RB",
-          "name": "RBOB gasoline futures · Commodity",
-          "price": 2.4403,
-          "changePct": 1.39188831217024,
-          "url": "https://www.cmegroup.com/search.html?q=RBOB%20gasoline%20futures"
+          "symbol": "HO",
+          "name": "Heating oil futures · Commodity",
+          "price": 3.2871,
+          "changePct": 1.4005018020950015,
+          "url": "https://www.cmegroup.com/search.html?q=Heating%20oil%20futures"
         },
         {
           "symbol": "CC",
@@ -1160,17 +1167,10 @@
           "url": "https://www.cmegroup.com/search.html?q=Cocoa%20futures"
         },
         {
-          "symbol": "HO",
-          "name": "Heating oil futures · Commodity",
-          "price": 3.2837,
-          "changePct": 1.2956185596846308,
-          "url": "https://www.cmegroup.com/search.html?q=Heating%20oil%20futures"
-        },
-        {
           "symbol": "ZW",
           "name": "Wheat futures · Commodity",
-          "price": 550.75,
-          "changePct": 0.8237986270022883,
+          "price": 551,
+          "changePct": 0.8695652173913043,
           "url": "https://www.cmegroup.com/search.html?q=Wheat%20futures"
         },
         {
@@ -1179,13 +1179,6 @@
           "price": 218.225,
           "changePct": 0.7153556831250762,
           "url": "https://www.cmegroup.com/search.html?q=Live%20cattle%20futures"
-        },
-        {
-          "symbol": "CT",
-          "name": "Cotton futures · Commodity",
-          "price": 89.75,
-          "changePct": 0.4139659408726174,
-          "url": "https://www.cmegroup.com/search.html?q=Cotton%20futures"
         },
         {
           "symbol": "SB",
@@ -1200,6 +1193,13 @@
           "price": 439.5,
           "changePct": 0.3997715591090805,
           "url": "https://www.cmegroup.com/search.html?q=Corn%20futures"
+        },
+        {
+          "symbol": "CT",
+          "name": "Cotton futures · Commodity",
+          "price": 89.63,
+          "changePct": 0.279707713430777,
+          "url": "https://www.cmegroup.com/search.html?q=Cotton%20futures"
         }
       ],
       "losers": [
@@ -1227,9 +1227,16 @@
         {
           "symbol": "BZ",
           "name": "Brent crude futures · Commodity",
-          "price": 85.9,
-          "changePct": -0.3249017221910585,
+          "price": 86.06,
+          "changePct": -0.13924379757581878,
           "url": "https://www.cmegroup.com/search.html?q=Brent%20crude%20futures"
+        },
+        {
+          "symbol": "CT",
+          "name": "Cotton futures · Commodity",
+          "price": 89.63,
+          "changePct": 0.279707713430777,
+          "url": "https://www.cmegroup.com/search.html?q=Cotton%20futures"
         },
         {
           "symbol": "ZC",
@@ -1246,13 +1253,6 @@
           "url": "https://www.cmegroup.com/search.html?q=Sugar%20futures"
         },
         {
-          "symbol": "CT",
-          "name": "Cotton futures · Commodity",
-          "price": 89.75,
-          "changePct": 0.4139659408726174,
-          "url": "https://www.cmegroup.com/search.html?q=Cotton%20futures"
-        },
-        {
           "symbol": "LE",
           "name": "Live cattle futures · Commodity",
           "price": 218.225,
@@ -1262,16 +1262,9 @@
         {
           "symbol": "ZW",
           "name": "Wheat futures · Commodity",
-          "price": 550.75,
-          "changePct": 0.8237986270022883,
+          "price": 551,
+          "changePct": 0.8695652173913043,
           "url": "https://www.cmegroup.com/search.html?q=Wheat%20futures"
-        },
-        {
-          "symbol": "HO",
-          "name": "Heating oil futures · Commodity",
-          "price": 3.2837,
-          "changePct": 1.2956185596846308,
-          "url": "https://www.cmegroup.com/search.html?q=Heating%20oil%20futures"
         },
         {
           "symbol": "CC",
@@ -1281,11 +1274,11 @@
           "url": "https://www.cmegroup.com/search.html?q=Cocoa%20futures"
         },
         {
-          "symbol": "RB",
-          "name": "RBOB gasoline futures · Commodity",
-          "price": 2.4403,
-          "changePct": 1.39188831217024,
-          "url": "https://www.cmegroup.com/search.html?q=RBOB%20gasoline%20futures"
+          "symbol": "HO",
+          "name": "Heating oil futures · Commodity",
+          "price": 3.2871,
+          "changePct": 1.4005018020950015,
+          "url": "https://www.cmegroup.com/search.html?q=Heating%20oil%20futures"
         },
         {
           "symbol": "NG",
@@ -1295,17 +1288,24 @@
           "url": "https://www.cmegroup.com/search.html?q=Natural%20gas%20futures"
         },
         {
+          "symbol": "RB",
+          "name": "RBOB gasoline futures · Commodity",
+          "price": 2.443,
+          "changePct": 1.504070461267831,
+          "url": "https://www.cmegroup.com/search.html?q=RBOB%20gasoline%20futures"
+        },
+        {
           "symbol": "GC",
           "name": "Gold futures · Commodity",
-          "price": 3692.3,
-          "changePct": 1.470263560898457,
+          "price": 3694.6,
+          "changePct": 1.5334712109241966,
           "url": "https://www.cmegroup.com/search.html?q=Gold%20futures"
         },
         {
           "symbol": "CL",
           "name": "WTI crude futures · Commodity",
-          "price": 79.5,
-          "changePct": 1.480729788531171,
+          "price": 79.67,
+          "changePct": 1.6977326069469,
           "url": "https://www.cmegroup.com/search.html?q=WTI%20crude%20futures"
         }
       ]
