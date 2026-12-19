@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T01:56:39.006Z",
+  "generatedAt": "2026-12-19T02:00:55.560Z",
   "health": "ok",
   "errors": [],
   "summary": "Captured 179 updates across news, markets, FX, crypto, commodities, and Singapore policy sources.",
@@ -153,7 +153,7 @@
         "url": "https://eservices.mas.gov.sg/statistics/fdanet/BondTreasuryBillsCMTBsAuctions.aspx"
       }
     ],
-    "updatedAt": "2026-12-19T01:56:41.072Z",
+    "updatedAt": "2026-12-19T02:00:57.766Z",
     "source": "MAS pages with public rate tracker fallback"
   },
   "cryptoFocus": [
@@ -161,69 +161,69 @@
       "id": "bitcoin",
       "symbol": "BTC",
       "name": "Bitcoin",
-      "price": 61141,
-      "change1h": 1.0291,
-      "change24h": 3.92597,
-      "change7d": -1.5887,
-      "change30d": -26.6608,
+      "price": 61222,
+      "change1h": 1.7596,
+      "change24h": 4.15644,
+      "change7d": -0.3035,
+      "change30d": -25.5343,
       "high24h": 60382,
       "low24h": 57100,
-      "volume24h": 38652481837,
-      "marketCap": 1230653574613,
-      "fdv": 1230653574613,
-      "volumeToMarketCap": 3.140809293074611,
+      "volume24h": 38719538640,
+      "marketCap": 1231587421643,
+      "fdv": 1231587421643,
+      "volumeToMarketCap": 3.1438725306520405,
       "ath": 162824,
-      "athDrawdown": -62.44963887387609,
+      "athDrawdown": -62.399891907826856,
       "circulatingSupply": 20124390.625,
       "totalSupply": 20124390.625,
       "marketCapRank": 1,
-      "lastUpdated": "2026-12-19T01:54:58.000Z",
+      "lastUpdated": "2026-12-19T01:59:56.000Z",
       "url": "https://www.coingecko.com/en/coins/bitcoin"
     },
     {
       "id": "ethereum",
       "symbol": "ETH",
       "name": "Ethereum",
-      "price": 2036.35,
-      "change1h": 1.7377,
-      "change24h": 8.08184,
-      "change7d": 6.4024,
-      "change30d": -13.1395,
+      "price": 2034.91,
+      "change1h": 1.3499,
+      "change24h": 7.99868,
+      "change7d": 7.6512,
+      "change30d": -12.3668,
       "high24h": 2017.75,
       "low24h": 1843.17,
-      "volume24h": 16358909841,
-      "marketCap": 249159585693,
-      "fdv": 249159585693,
-      "volumeToMarketCap": 6.565635351937252,
+      "volume24h": 16345405068,
+      "marketCap": 248880868530,
+      "fdv": 248880868530,
+      "volumeToMarketCap": 6.567561887959954,
       "ath": 6489.66,
-      "athDrawdown": -68.62162270442519,
+      "athDrawdown": -68.64381184838652,
       "circulatingSupply": 122314364.2023352,
       "totalSupply": 122314364.2023352,
       "marketCapRank": 2,
-      "lastUpdated": "2026-12-19T01:54:58.000Z",
+      "lastUpdated": "2026-12-19T01:59:56.000Z",
       "url": "https://www.coingecko.com/en/coins/ethereum"
     },
     {
       "id": "hyperliquid",
       "symbol": "HYPE",
       "name": "Hyperliquid",
-      "price": 86.96,
-      "change1h": -0.4525,
-      "change24h": 6.39429,
-      "change7d": 10.5395,
-      "change30d": -1.2096,
+      "price": 87.02,
+      "change1h": 1.066,
+      "change24h": 6.28759,
+      "change7d": 11.8289,
+      "change30d": -0.4078,
       "high24h": 87.23,
       "low24h": 80.95,
-      "volume24h": 949965448,
-      "marketCap": 20471883623,
-      "fdv": 82467514853,
-      "volumeToMarketCap": 4.640342166329635,
+      "volume24h": 956049649,
+      "marketCap": 20478945714,
+      "fdv": 82495963291,
+      "volumeToMarketCap": 4.668451503079169,
       "ath": 124.99,
-      "athDrawdown": -30.42643411472918,
+      "athDrawdown": -30.37843027442195,
       "circulatingSupply": 235368555.39673126,
       "totalSupply": 948142349.5513793,
       "marketCapRank": 10,
-      "lastUpdated": "2026-12-19T01:54:58.000Z",
+      "lastUpdated": "2026-12-19T01:59:56.000Z",
       "url": "https://www.coingecko.com/en/coins/hyperliquid"
     }
   ],
@@ -882,105 +882,105 @@
           "symbol": "PEPE",
           "name": "Pepe",
           "price": 0.00000545,
-          "changePct": 10.00029,
+          "changePct": 9.92508,
           "url": "https://www.coingecko.com/en/coins/pepe"
         },
         {
           "symbol": "UNI",
           "name": "Uniswap",
-          "price": 5.77,
-          "changePct": 9.77357,
+          "price": 5.74,
+          "changePct": 9.14239,
           "url": "https://www.coingecko.com/en/coins/uniswap"
         },
         {
           "symbol": "ETH",
           "name": "Ethereum",
-          "price": 2036.15,
-          "changePct": 8.08442,
+          "price": 2034.91,
+          "changePct": 7.99868,
           "url": "https://www.coingecko.com/en/coins/ethereum"
+        },
+        {
+          "symbol": "DOGE",
+          "name": "Dogecoin",
+          "price": 0.064782,
+          "changePct": 7.69483,
+          "url": "https://www.coingecko.com/en/coins/dogecoin"
         },
         {
           "symbol": "AAVE",
           "name": "Aave",
-          "price": 129.38,
-          "changePct": 8.03094,
+          "price": 129.34,
+          "changePct": 7.67795,
           "url": "https://www.coingecko.com/en/coins/aave"
         },
         {
           "symbol": "NEAR",
           "name": "NEAR Protocol",
           "price": 3.16,
-          "changePct": 7.71833,
+          "changePct": 7.48594,
           "url": "https://www.coingecko.com/en/coins/near"
-        },
-        {
-          "symbol": "DOGE",
-          "name": "Dogecoin",
-          "price": 0.064802,
-          "changePct": 7.70675,
-          "url": "https://www.coingecko.com/en/coins/dogecoin"
         },
         {
           "symbol": "SUI",
           "name": "Sui",
-          "price": 0.794335,
-          "changePct": 7.37082,
+          "price": 0.793666,
+          "changePct": 7.06997,
           "url": "https://www.coingecko.com/en/coins/sui"
         },
         {
           "symbol": "VVV",
           "name": "Venice Token",
-          "price": 37.05,
-          "changePct": 6.69706,
+          "price": 37,
+          "changePct": 6.44739,
           "url": "https://www.coingecko.com/en/coins/venice-token"
-        },
-        {
-          "symbol": "LINK",
-          "name": "Chainlink",
-          "price": 10.51,
-          "changePct": 6.63583,
-          "url": "https://www.coingecko.com/en/coins/chainlink"
         },
         {
           "symbol": "HYPE",
           "name": "Hyperliquid",
-          "price": 86.99,
-          "changePct": 6.41279,
+          "price": 87.02,
+          "changePct": 6.28759,
           "url": "https://www.coingecko.com/en/coins/hyperliquid"
         },
         {
-          "symbol": "QNT",
-          "name": "Quant",
-          "price": 161.79,
-          "changePct": 6.22866,
-          "url": "https://www.coingecko.com/en/coins/quant-network"
+          "symbol": "LINK",
+          "name": "Chainlink",
+          "price": 10.48,
+          "changePct": 6.23466,
+          "url": "https://www.coingecko.com/en/coins/chainlink"
         },
         {
           "symbol": "SOL",
           "name": "Solana",
-          "price": 77.5,
-          "changePct": 6.04735,
+          "price": 77.49,
+          "changePct": 6.10924,
           "url": "https://www.coingecko.com/en/coins/solana"
+        },
+        {
+          "symbol": "QNT",
+          "name": "Quant",
+          "price": 161.59,
+          "changePct": 6.03637,
+          "url": "https://www.coingecko.com/en/coins/quant-network"
         },
         {
           "symbol": "M",
           "name": "MemeCore",
-          "price": 0.762087,
-          "changePct": 5.52743,
+          "price": 0.764206,
+          "changePct": 5.80826,
           "url": "https://www.coingecko.com/en/coins/memecore"
         },
         {
           "symbol": "TAO",
           "name": "Bittensor",
-          "price": 220.4,
-          "changePct": 5.50503,
+          "price": 220.59,
+          "changePct": 5.49997,
           "url": "https://www.coingecko.com/en/coins/bittensor"
         },
         {
           "symbol": "CC",
           "name": "Canton",
-          "price": 0.101574,
-          "changePct": 5.43285,
+          "price": 0.101444,
+          "changePct": 5.31374,
           "url": "https://www.coingecko.com/en/coins/canton-network"
         }
       ],
@@ -988,106 +988,106 @@
         {
           "symbol": "JST",
           "name": "JUST",
-          "price": 0.20651,
-          "changePct": -1.54029,
+          "price": 0.206673,
+          "changePct": -1.67232,
           "url": "https://www.coingecko.com/en/coins/just"
         },
         {
           "symbol": "PAXG",
           "name": "PAX Gold",
-          "price": 4731.97,
-          "changePct": -1.23125,
+          "price": 4732.1,
+          "changePct": -1.23177,
           "url": "https://www.coingecko.com/en/coins/pax-gold"
         },
         {
           "symbol": "XAUT",
           "name": "Tether Gold",
-          "price": 4740.99,
-          "changePct": -1.12612,
+          "price": 4741.67,
+          "changePct": -1.11014,
           "url": "https://www.coingecko.com/en/coins/tether-gold"
         },
         {
           "symbol": "EURSAFO",
           "name": "Spiko Amundi Overnight Swap Fund (EUR)",
           "price": 1.42,
-          "changePct": -0.43634,
+          "changePct": -0.41654,
           "url": "https://www.coingecko.com/en/coins/spiko-amundi-overnight-swap-fund-eur"
         },
         {
           "symbol": "GRAM",
           "name": "Gram (prev. Toncoin)",
-          "price": 0.986485,
-          "changePct": -0.29137,
+          "price": 0.985872,
+          "changePct": -0.21284,
           "url": "https://www.coingecko.com/en/coins/the-open-network"
         },
         {
           "symbol": "LEO",
           "name": "LEO Token",
           "price": 11.71,
-          "changePct": 0.06753,
+          "changePct": 0.06885,
           "url": "https://www.coingecko.com/en/coins/leo-token"
         },
         {
-          "symbol": "DAI",
-          "name": "Dai",
+          "symbol": "OUSD",
+          "name": "Open USD",
           "price": 1.3,
-          "changePct": 0.07642,
-          "url": "https://www.coingecko.com/en/coins/dai"
+          "changePct": 0.07126,
+          "url": "https://www.coingecko.com/en/coins/open-usd"
         },
         {
           "symbol": "USDS",
           "name": "USDS",
           "price": 1.3,
-          "changePct": 0.08486,
+          "changePct": 0.09028,
           "url": "https://www.coingecko.com/en/coins/usds"
         },
         {
           "symbol": "PYUSD",
           "name": "PayPal USD",
           "price": 1.3,
-          "changePct": 0.09524,
+          "changePct": 0.09944,
           "url": "https://www.coingecko.com/en/coins/paypal-usd"
         },
         {
-          "symbol": "OUSD",
-          "name": "Open USD",
+          "symbol": "DAI",
+          "name": "Dai",
           "price": 1.3,
-          "changePct": 0.10464,
-          "url": "https://www.coingecko.com/en/coins/open-usd"
+          "changePct": 0.10014,
+          "url": "https://www.coingecko.com/en/coins/dai"
         },
         {
-          "symbol": "BUIDL",
-          "name": "BlackRock USD Institutional Digital Liquidity Fund",
-          "price": 1.3,
-          "changePct": 0.10501,
-          "url": "https://www.coingecko.com/en/coins/blackrock-usd-institutional-digital-liquidity-fund"
+          "symbol": "USDY",
+          "name": "Ondo US Dollar Yield",
+          "price": 1.51,
+          "changePct": 0.10556,
+          "url": "https://www.coingecko.com/en/coins/ondo-us-dollar-yield"
         },
         {
           "symbol": "USDGO",
           "name": "USDGO",
           "price": 1.3,
-          "changePct": 0.10884,
+          "changePct": 0.11365,
           "url": "https://www.coingecko.com/en/coins/usdgo"
+        },
+        {
+          "symbol": "BUIDL",
+          "name": "BlackRock USD Institutional Digital Liquidity Fund",
+          "price": 1.3,
+          "changePct": 0.11879,
+          "url": "https://www.coingecko.com/en/coins/blackrock-usd-institutional-digital-liquidity-fund"
         },
         {
           "symbol": "USDG",
           "name": "Global Dollar",
           "price": 1.3,
-          "changePct": 0.11074,
+          "changePct": 0.12648,
           "url": "https://www.coingecko.com/en/coins/global-dollar"
-        },
-        {
-          "symbol": "RLUSD",
-          "name": "Ripple USD",
-          "price": 1.3,
-          "changePct": 0.12002,
-          "url": "https://www.coingecko.com/en/coins/ripple-usd"
         },
         {
           "symbol": "U",
           "name": "United Stables",
           "price": 1.3,
-          "changePct": 0.1232,
+          "changePct": 0.13192,
           "url": "https://www.coingecko.com/en/coins/united-stables"
         }
       ]
